@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#1b1034" />
+    <title>Lilith's Kingdom</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="phone-shell" aria-label="Lilith's Kingdom mobile game">
+      <section class="hud">
+        <div>
+          <span class="eyebrow">Lilith's Kingdom</span>
+          <h1>Moonlit Crown Run</h1>
+        </div>
+        <div class="stats" aria-live="polite">
+          <span>Crystals <strong id="score">0</strong></span>
+          <span>Hearts <strong id="lives">3</strong></span>
+        </div>
+      </section>
+
+      <canvas id="game" width="390" height="640" aria-label="Playable game canvas"></canvas>
+
+      <section class="panel">
+        <div class="character-card">
+          <div class="portrait" aria-hidden="true">☾</div>
+          <div>
+            <h2>Princess Lilith</h2>
+            <p>Guide the violet-crowned heroine through a haunted anime kingdom and collect moon crystals before the shadow bats arrive.</p>
+          </div>
+        </div>
+        <p id="message" class="message">Tap Start, then drag or use ◀ ▶ to move Lilith.</p>
+        <div class="controls">
+          <button id="left" aria-label="Move left">◀</button>
+          <button id="start">Start</button>
+          <button id="right" aria-label="Move right">▶</button>
+        </div>
+      </section>
+    </main>
+    <script src="src/game.js"></script>
+  </body>
+</html>
