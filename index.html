@@ -17,6 +17,8 @@
         <div class="stats" aria-live="polite">
           <span>Crystals <strong id="score">0</strong></span>
           <span>Hearts <strong id="lives">3</strong></span>
+          <span>Level <strong id="level">1</strong></span>
+          <span>Best <strong id="best">0</strong></span>
         </div>
       </section>
 
@@ -30,10 +32,15 @@
             <p>Guide the violet-crowned heroine through a haunted anime kingdom and collect moon crystals before the shadow bats arrive.</p>
           </div>
         </div>
-        <p id="message" class="message">Tap Start, then drag or use ◀ ▶ to move Lilith.</p>
+        <p id="message" class="message">Tap Start, then drag or use ◀ ▶ to move Lilith. Grab shields for protection.</p>
+        <div class="quest-strip" aria-live="polite">
+          <span>Quest: <strong id="quest">Collect 10 crystals</strong></span>
+          <span>Shield: <strong id="shield">Off</strong></span>
+        </div>
         <div class="controls">
           <button id="left" aria-label="Move left">◀</button>
           <button id="start">Start</button>
+          <button id="pause" aria-label="Pause game">Pause</button>
           <button id="right" aria-label="Move right">▶</button>
         </div>
       </section>

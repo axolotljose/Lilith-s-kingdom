@@ -106,9 +106,24 @@ p { color: #dac8ef; font-size: 0.88rem; line-height: 1.35; }
   text-align: center;
 }
 
+.quest-strip {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 9px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #dac8ef;
+  font-size: 0.76rem;
+}
+
+.quest-strip strong { color: #fff2a3; }
+
 .controls {
   display: grid;
-  grid-template-columns: 1fr 1.5fr 1fr;
+  grid-template-columns: 1fr 1.25fr 1.25fr 1fr;
   gap: 10px;
 }
 
@@ -126,7 +141,7 @@ button {
 button:active { transform: translateY(5px); box-shadow: 0 3px 0 #7d4bc4; }
 
 @media (max-height: 720px) {
-  .character-card p { display: none; }
+  .character-card p, .quest-strip { display: none; }
   .phone-shell { gap: 8px; padding: 8px; }
   .panel, .hud { border-radius: 18px; }
 }
